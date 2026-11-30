@@ -113,7 +113,8 @@ function Home() {
         <p className="lede">
           I am a Research Assistant at the{' '}
           <a href="https://homepage.iis.sinica.edu.tw/pages/lwku/">NLPSA Lab</a>,
-          Academia Sinica, working with Prof. Lun-Wei Ku. I graduated from Vassar
+          Academia Sinica, working with Prof.{' '}
+          <a href="https://homepage.iis.sinica.edu.tw/pages/lwku/">Lun-Wei Ku</a>. I graduated from Vassar
           College in 2026 with an A.B. in Computer Science and a minor in Statistics.
         </p>
         <p className="lede">
@@ -210,7 +211,7 @@ function ExperienceSection() {
                   <span className="summary-description">{experience.description}</span>
                 </span>
               </summary>
-              <p>{experience.details}</p>
+              <p><RichText text={experience.details} /></p>
               <TagLine tags={experience.tags} />
             </details>
           </li>
@@ -320,6 +321,18 @@ function PublicationSection() {
   )
 }
 
+function RichText({ text }) {
+  const parts = text.split(/(\[[^\]]+\]\([^)]+\))/g)
+  return parts.map((part, i) => {
+    const m = part.match(/^\[([^\]]+)\]\(([^)]+)\)$/)
+    return m ? (
+      <a href={m[2]} key={i} rel="noreferrer" target="_blank">{m[1]}</a>
+    ) : (
+      <span key={i}>{part}</span>
+    )
+  })
+}
+
 function Authors({ text }) {
   const parts = text.split('Aspen Wang')
   return parts.map((part, i) => (
@@ -338,7 +351,7 @@ function OngoingSection() {
         {ongoing.map((item) => (
           <li className="entry-item plain-entry" key={item.title}>
             <strong>{item.title}</strong>
-            <span className="summary-description">{item.description}</span>
+            <span className="summary-description"><RichText text={item.description} /></span>
           </li>
         ))}
       </ul>
@@ -356,7 +369,7 @@ function FormattedTitle({ title }) {
   return (
     <>
       {name}
-      <span className="title-place"> @ {place}</span>
+      <span className="title-place"> @ <RichText text={place} /></span>
     </>
   )
 }

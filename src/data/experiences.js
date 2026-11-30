@@ -55,7 +55,7 @@ export const ongoing = [
   {
     title: 'Authorship of the Chikubashō',
     description:
-      'Computational approaches to a disputed authorship question in medieval Japanese didactic writing, with Prof. Pier Carlo Tommasi. (Vassar)',
+      'Computational approaches to a disputed authorship question in medieval Japanese didactic writing, with Prof. [Pier Carlo Tommasi](https://www.vassar.edu/faculty/ptommasi). (Vassar)',
   },
 ]
 
@@ -67,9 +67,9 @@ export const experiences = [
     tags: ['responsible AI', 'LLM evaluation', 'computational social science'],
   },
   {
-    title: 'Research Assistant @ ACM Lab, UNC Chapel Hill',
+    title: 'Research Assistant @ [ACM Lab](https://www.acmlab.org/), UNC Chapel Hill',
     description: 'Data harmonization for neuroimaging.',
-    details: 'At the [ACM Lab](https://www.acmlab.org/), with Prof. [Guorong Wu](https://www.med.unc.edu/psych/people/guorong-wu-phd-2). (Spring 2026 - Summer 2026)',
+    details: 'With Prof. [Guorong Wu](https://www.med.unc.edu/psych/people/guorong-wu-phd-2). (Spring 2026 - Summer 2026)',
     tags: ['AI4Science', 'machine learning'],
   },
   {
@@ -87,7 +87,7 @@ export const experiences = [
   {
     title: 'Summer Intern @ [Depositar Lab](https://lab.depositar.io/), Academia Sinica',
     description: 'Research data infrastructure for digital archives.',
-    details: 'On the [depositar](https://data.depositar.io/) research data repository, with Dr. [Tyng-Ruey Chuang](https://homepage.iis.sinica.edu.tw/~trc/public/). (Summer 2024)',
+    details: 'With Dr. [Tyng-Ruey Chuang](https://homepage.iis.sinica.edu.tw/~trc/public/). (Summer 2024)',
     tags: ['research data', 'digital archives'],
   },
 ]
