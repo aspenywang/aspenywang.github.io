@@ -85,7 +85,7 @@ export const experiences = [
     tags: ['digital humanities', 'NLP'],
   },
   {
-    title: 'Summer Intern @ Depositar Lab, Academia Sinica',
+    title: 'Summer Intern @ [Depositar Lab](https://lab.depositar.io/), Academia Sinica',
     description: 'Research data infrastructure for digital archives.',
     details: 'On the [depositar](https://data.depositar.io/) research data repository, with Dr. [Tyng-Ruey Chuang](https://homepage.iis.sinica.edu.tw/~trc/public/). (Summer 2024)',
     tags: ['research data', 'digital archives'],
