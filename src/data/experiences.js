@@ -63,31 +63,31 @@ export const experiences = [
   {
     title: 'Research Assistant @ NLPSA Lab, Academia Sinica',
     description: 'Responsible AI and LLMs as synthetic respondents.',
-    details: 'Advised by Prof. Lun-Wei Ku. (Jul 2026 - Present)',
+    details: 'Advised by Prof. [Lun-Wei Ku](https://homepage.iis.sinica.edu.tw/pages/lwku/). (Jul 2026 - Present)',
     tags: ['responsible AI', 'LLM evaluation', 'computational social science'],
   },
   {
     title: 'Research Assistant @ ACM Lab, UNC Chapel Hill',
     description: 'Data harmonization for neuroimaging.',
-    details: '(Spring 2026 - Present)',
+    details: 'At the [ACM Lab](https://www.acmlab.org/), with Prof. [Guorong Wu](https://www.med.unc.edu/psych/people/guorong-wu-phd-2). (Spring 2026 - Summer 2026)',
     tags: ['AI4Science', 'machine learning'],
   },
   {
     title: 'Research Intern @ University of Tennessee, Knoxville',
     description: 'Trustworthy ML and LLM reasoning.',
-    details: 'With Prof. Fnu Suya. (May 2025 - Present)',
+    details: 'With Prof. [Fnu Suya](https://eecs.utk.edu/people/fnu-suya). (May 2025 - Present)',
     tags: ['trustworthy ML', 'LLM reasoning'],
   },
   {
     title: 'Research Assistant @ Vassar College',
     description: 'Computational analysis of premodern Japanese texts.',
-    details: 'With Prof. Pier Carlo Tommasi. (May 2025 - Present)',
+    details: 'With Prof. [Pier Carlo Tommasi](https://www.vassar.edu/faculty/ptommasi). (May 2025 - Present)',
     tags: ['digital humanities', 'NLP'],
   },
   {
     title: 'Summer Intern @ Depositar Lab, Academia Sinica',
     description: 'Research data infrastructure for digital archives.',
-    details: 'With Dr. Tyng-Ruey Chuang. (Summer 2024)',
+    details: 'On the [depositar](https://data.depositar.io/) research data repository, with Dr. [Tyng-Ruey Chuang](https://homepage.iis.sinica.edu.tw/~trc/public/). (Summer 2024)',
     tags: ['research data', 'digital archives'],
   },
 ]
