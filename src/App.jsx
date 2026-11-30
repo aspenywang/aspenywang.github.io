@@ -1,8 +1,7 @@
 import { useEffect, useMemo, useState } from 'react'
 
 import portraitUrl from './assets/portrait.jpg'
-import resumeUrl from './assets/cv.pdf'
-import { experiences, publications, teaching } from './data/experiences'
+import { experiences, news, ongoing, publications, teaching } from './data/experiences'
 
 const navItems = [
   { label: 'Home', path: '/' },
@@ -95,13 +94,10 @@ function Home() {
       <aside className="profile-panel">
         <img className="portrait" src={portraitUrl} alt="Aspen Wang" />
         <div className="profile-links" aria-label="Contact and profile links">
-          <IconLink href={resumeUrl} label="CV">
-            CV
-          </IconLink>
           <IconLink href="https://github.com/aspenywang" label="GitHub">
             <GitHubIcon />
           </IconLink>
-          <IconLink href="https://twitter.com/aspenywang" label="Twitter">
+          <IconLink href="https://x.com/aspenywang" label="X (Twitter)">
             <TwitterIcon />
           </IconLink>
           <IconLink href="https://www.linkedin.com/in/aspenywang/" label="LinkedIn">
@@ -113,27 +109,29 @@ function Home() {
       <div className="home-content">
         <section className="intro-section" aria-labelledby="intro-heading">
         <h1 id="intro-heading">hi, i'm aspen.</h1>
+        <p className="pronouns">pronouns: they/them</p>
         <p className="lede">
-          I recently graduated from Vassar College 
-          with a B.A. in Computer Science and
-          a minor in Statistics.<br />
-          I am currently a Research Assistant at the{' '}
+          I am a Research Assistant at the{' '}
           <a href="https://homepage.iis.sinica.edu.tw/pages/lwku/">NLPSA Lab</a>,
-          Academia Sinica, and also work with the{' '}
-          <a href="https://www.acmlab.org/">ACM Lab</a> at UNC, Chapel Hill.
+          Academia Sinica, working with Prof. Lun-Wei Ku. I graduated from Vassar
+          College in 2026 with an A.B. in Computer Science and a minor in Statistics.
         </p>
         <p className="lede">
-          My research interests center on reliable and trustworthy AI, LLM localization,
-          low-resource and underrepresented NLP, and human-centered AI.
+          I study what AI systems can know about people: how they come to represent
+          human views, language, and cultures, and when that knowledge can be trusted.
+          My current work audits LLMs used as synthetic survey respondents. I also work
+          on computational approaches to premodern Japanese texts and archives.
         </p>
         <p className="lede">
-          Outside of research, I enjoy gaming, traveling, literature, and design.
+          I am applying to PhD programs for Fall 2027.
         </p>
         </section>
 
+        <NewsSection />
+        <PublicationSection />
+        <OngoingSection />
         <ExperienceSection />
         <TeachingSection />
-        <PublicationSection />
       </div>
     </section>
   )
@@ -250,22 +248,97 @@ function TeachingSection() {
   )
 }
 
+function NewsSection() {
+  return (
+    <section className="content-section" aria-labelledby="news-heading">
+      <h2 id="news-heading">news</h2>
+      <ul className="news-list">
+        {news.map((item) => (
+          <li key={item.date + item.text}>
+            <span className="news-date">{item.date}</span>
+            <span>
+              {item.text}
+              {item.link && (
+                <>
+                  {' '}
+                  <a href={item.link} rel="noreferrer" target="_blank">[link]</a>
+                </>
+              )}
+            </span>
+          </li>
+        ))}
+      </ul>
+    </section>
+  )
+}
+
 function PublicationSection() {
   return (
     <section className="content-section" aria-labelledby="publication-heading">
-      <h2 id="publication-heading">publication</h2>
+      <h2 id="publication-heading">papers</h2>
       <ul className="entry-list">
-        {publications.map((publication) => (
+        {publications.map((publication) =>
+          !publication.details && !publication.links ? (
+            <li className="entry-item plain-entry" key={publication.title}>
+              <strong>{publication.title}</strong>
+              <span className="summary-description">
+                <Authors text={publication.authors} />
+              </span>
+              <span className="summary-description">{publication.venue}</span>
+            </li>
+          ) : (
           <li className="entry-item" key={publication.title}>
             <details>
               <summary>
                 <span className="summary-content">
                   <strong>{publication.title}</strong>
+                  {publication.authors && (
+                    <span className="summary-description">
+                      <Authors text={publication.authors} />
+                    </span>
+                  )}
                   <span className="summary-description">{publication.venue}</span>
                 </span>
               </summary>
-              <p>{publication.details}</p>
+              {publication.details && <p>{publication.details}</p>}
+              {publication.links?.length > 0 && (
+                <p className="tag-line">
+                  {publication.links.map((link, i) => (
+                    <span key={link.href}>
+                      {i > 0 && ' / '}
+                      <a href={link.href} rel="noreferrer" target="_blank">{link.label}</a>
+                    </span>
+                  ))}
+                </p>
+              )}
             </details>
+          </li>
+          ),
+        )}
+      </ul>
+    </section>
+  )
+}
+
+function Authors({ text }) {
+  const parts = text.split('Aspen Wang')
+  return parts.map((part, i) => (
+    <span key={i}>
+      {i > 0 && <b className="me">Aspen Wang</b>}
+      {part}
+    </span>
+  ))
+}
+
+function OngoingSection() {
+  return (
+    <section className="content-section" aria-labelledby="ongoing-heading">
+      <h2 id="ongoing-heading">ongoing</h2>
+      <ul className="entry-list">
+        {ongoing.map((item) => (
+          <li className="entry-item plain-entry" key={item.title}>
+            <strong>{item.title}</strong>
+            <span className="summary-description">{item.description}</span>
           </li>
         ))}
       </ul>

@@ -1,60 +1,100 @@
-export const experiences = [
-{
-  title: 'Research Assistant @ NLPSA Lab, Academia Sinica',
-  description: 'Localized LLM evaluation and alignment.',
-  details:
-    'Working on localized LLM evaluation, cultural-context reasoning, and alignment for public-interest language technologies.(Summer, 2026 - Present)',
-  tags: [
-    'NLP',
-    'LLM Evaluation',
-    'Alignment',
-    'Localized AI',
-    'Trustworthy AI',
-    'Human-Centered AI',
-  ],
-},
+export const news = [
   {
-    title: 'Research Assistant @ ACM Lab, UNC Chapel Hill',
-    description: 'Data Harmonization & Neuroimaging Classification.',
-    details:
-      'Working on heterogeneous data harmonization methods for neuroimaging & biomedical data. (Spring, 2026 - Present)',
-    tags: ['AI4Science', 'data harmonization', 'neuroimaging', 'machine learning'],
+    date: 'Nov 2026',
+    text: 'Preprint "Necessary for What?" on demographic disclosure to LLM synthetic respondents is on arXiv.',
+    link: 'https://arxiv.org/abs/2611.20606',
   },
   {
-    title: 'Research Intern @ University of Tennessee, Knoxville',
-    description: 'Reliable and trustworthy machine learning.',
-    details:
-      'Worked on semi-supervised learning, calibration, and model reliability under label ambiguity. (Summer, 2025 - Spring, 2026)',
-    tags: ['ML', 'calibration', 'trustworthy AI'],
+    date: 'Nov 2026',
+    text: 'Submitted "Necessary for What?" to FAccT 2027.',
   },
   {
-    title: 'Research Intern @ Vassar College',
-    description: 'Low-resource NLP and topic modeling.',
-    details:
-      'Built text mining workflows for premodern Japanese text collections, including preprocessing, representation learning, and exploratory analysis. (Summer, 2025)',
-    tags: ['NLP', 'topic modeling', 'digital humanities'],
+    date: 'Oct 2026',
+    text: 'Submitted "How Do Stylistic Rewrites Impact Inference-Time Computation?" to ACL ARR.',
   },
   {
-    title: 'Research Intern @ Academia Sinica',
-    description: 'Research data infrastructure and ETL.',
-    details:
-      'Developed reusable ETL workflows and data infrastructure for research data management and digital preservation. (Summer, 2024)',
-    tags: ['data systems', 'ETL', 'research tools'],
-  }
-]
-
-export const teaching = [
+    date: 'Jul 2026',
+    text: 'Joined the NLPSA Lab at Academia Sinica as a full-time research assistant.',
+  },
   {
-    title: 'Teaching Assistant @ Vassar College',
-    courses: ['CMPU 331 Compilers (Spring 2026)', 'CMPU 145 Foundations of Computer Science (Fall 2025)'],
+    date: 'May 2026',
+    text: 'Graduated from Vassar College with an A.B. in Computer Science and a minor in Statistics.',
   },
 ]
 
 export const publications = [
   {
-    title: 'Manuscript on Semi-Supervised Learning under Label Ambiguity',
-    venue: 'Submitted to NeurIPS 2026 for review',
+    title: 'Necessary for What? Auditing Demographic Disclosure to LLM Synthetic Respondents',
+    authors: 'Aspen Wang and Lun-Wei Ku.',
+    venue: 'Preprint, arXiv:2611.20606.',
+    links: [
+      { label: 'arXiv', href: 'https://arxiv.org/abs/2611.20606' },
+      { label: 'code', href: 'https://github.com/aspenywang/necessary-for-what' },
+    ],
     details:
-      'Work on reliable semi-supervised learning, model calibration, and reliability under label ambiguity.',
+      'When an LLM already sees a respondent\'s own survey answers, does telling it their demographics make synthetic respondents more faithful? Across eleven open-weight models on ISSP and OpinionQA, disclosure recovers only a small share of real group differences, compresses their magnitudes, and moves estimates mostly in a common direction, while standard average metrics often fail to show which group-level conclusions are right.',
+  },
+  {
+    title: 'How Do Stylistic Rewrites Impact Inference-Time Computation?',
+    authors: 'G. Lakshmanan*, A. Taki*, Aspen Wang*, and F. Suya.',
+    venue: 'Submitted to ACL ARR (Oct. 2026). *Equal contribution.',
+  },
+  {
+    title: 'Ambiguity Is Not Noise: Calibrating Semi-Supervised Learning Where Annotators Disagree',
+    authors: 'A. Taki*, Aspen Wang*, G. Lakshmanan, and F. Suya.',
+    venue: 'In revision for ICML 2027. *Equal contribution.',
+  },
+]
+
+export const ongoing = [
+  {
+    title: 'Expert vs. crowd LLM forecasting',
+    description:
+      'When should an LLM forecast a collective outcome as a single expert, and when should it simulate a crowd? Studied on referenda and U.S. ballot measures. (NLPSA Lab)',
+  },
+  {
+    title: 'Authorship of the Chikubashō',
+    description:
+      'Computational approaches to a disputed authorship question in medieval Japanese didactic writing, with Prof. Pier Carlo Tommasi. (Vassar)',
+  },
+]
+
+export const experiences = [
+  {
+    title: 'Research Assistant @ NLPSA Lab, Academia Sinica',
+    description: 'Responsible AI and LLMs as synthetic respondents.',
+    details: 'Advised by Prof. Lun-Wei Ku. (Jul 2026 - Present)',
+    tags: ['responsible AI', 'LLM evaluation', 'computational social science'],
+  },
+  {
+    title: 'Research Assistant @ ACM Lab, UNC Chapel Hill',
+    description: 'Data harmonization for neuroimaging.',
+    details: '(Spring 2026 - Present)',
+    tags: ['AI4Science', 'machine learning'],
+  },
+  {
+    title: 'Research Intern @ University of Tennessee, Knoxville',
+    description: 'Trustworthy ML and LLM reasoning.',
+    details: 'With Prof. Fnu Suya. (May 2025 - Present)',
+    tags: ['trustworthy ML', 'LLM reasoning'],
+  },
+  {
+    title: 'Research Assistant @ Vassar College',
+    description: 'Computational analysis of premodern Japanese texts.',
+    details: 'With Prof. Pier Carlo Tommasi. (May 2025 - Present)',
+    tags: ['digital humanities', 'NLP'],
+  },
+  {
+    title: 'Summer Intern @ Depositar Lab, Academia Sinica',
+    description: 'Research data infrastructure for digital archives.',
+    details: 'With Dr. Tyng-Ruey Chuang. (Summer 2024)',
+    tags: ['research data', 'digital archives'],
+  },
+]
+
+export const teaching = [
+  {
+    title: 'Teaching Assistant @ Vassar College',
+    courses: ['CMPU 331 Compilers (2025-2026)', 'CMPU 145 Foundations of Computer Science (2025-2026)'],
   },
 ]
