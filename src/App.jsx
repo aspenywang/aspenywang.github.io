@@ -103,6 +103,9 @@ function Home() {
           <IconLink href="https://www.linkedin.com/in/aspenywang/" label="LinkedIn">
             <LinkedInIcon />
           </IconLink>
+          <IconLink href="https://scholar.google.com/citations?user=IEIZ3dsAAAAJ" label="Google Scholar">
+            <ScholarIcon />
+          </IconLink>
         </div>
       </aside>
 
@@ -175,6 +178,14 @@ function LinkedInIcon() {
   return (
     <svg aria-hidden="true" viewBox="0 0 24 24">
       <path d="M5.3 8.8h3.1v9.9H5.3V8.8Zm1.6-4.9a1.8 1.8 0 1 1 0 3.6 1.8 1.8 0 0 1 0-3.6Zm3.5 4.9h3v1.4h.1c.4-.8 1.4-1.7 3-1.7 3.2 0 3.8 2.1 3.8 4.8v5.4h-3.1v-4.8c0-1.2 0-2.7-1.6-2.7s-1.9 1.3-1.9 2.6v4.9h-3.1V8.8Z" />
+    </svg>
+  )
+}
+
+function ScholarIcon() {
+  return (
+    <svg aria-hidden="true" viewBox="0 0 24 24">
+      <path d="M5.242 13.769 0 9.5 12 0l12 9.5-5.242 4.269C17.548 11.249 14.978 9.5 12 9.5c-2.977 0-5.548 1.748-6.758 4.269ZM12 10a7 7 0 1 0 0 14 7 7 0 0 0 0-14Z" />
     </svg>
   )
 }
